@@ -28,3 +28,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Research profile figures｜研究頁圖像
+
+- `research-focus.png`: typographic graphic for the research profile.｜研究方向的雙語字體圖像。
+- `space-invaders-holdout.png`: course experiment figure derived from the [100 held-out episode records](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105/blob/302d7225cd5a75fcdb562845bc2c6c3ea72d9e88/evaluation-episodes.csv). The bars count episodes by return.｜依固定版本的 100 個保留回合紀錄繪製，長條顯示各回報值的回合數。
+- Certificate images and their issuer links are documented in [the credential index](certificates/README.md).｜證書圖片與發證連結見證書索引。
