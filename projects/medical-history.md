@@ -258,9 +258,9 @@ The original 99 series are listed above. This table links each added source to i
 
 ## 其他語言比較醫學史｜Comparative medical history in other languages（2026-12-12–13）
 
-補列 15 件不同館藏底本的日文與歐文醫學史資料。這是上方原有華文文獻範圍之外的分組；包含日本醫學教育及組織史、歐洲醫學職業名錄和慈善醫院報告。原有 99 系列統計依其原範圍保留，不重複計入本組。資料可經 [Zenodo 醫學史社群](https://zenodo.org/communities/late-qing-medical-history/records) 瀏覽。
+補列 16 件不同館藏底本的日文與歐文醫學史資料。這是上方原有華文文獻範圍之外的分組；包含日本醫學教育及組織史、歐洲醫學職業名錄和慈善醫院報告。原有 99 系列統計依其原範圍保留，不重複計入本組。資料可經 [Zenodo 醫學史社群](https://zenodo.org/communities/late-qing-medical-history/records) 瀏覽。
 
-Additional comparative sources (15 distinct series), separate from the historical Chinese-source scope counted above. Diplomatic and reading-order text, JSON and TEI are available in the fixed releases below. Source-linked AI-assisted transcriptions have been independently read and image-adjudicated, but not subjected to full human double collation or expert adjudication.
+Additional comparative sources (16 distinct series), separate from the historical Chinese-source scope counted above. Diplomatic and reading-order text, JSON and TEI are available in the fixed releases below. Source-linked AI-assisted transcriptions have been independently read and image-adjudicated, but not subjected to full human double collation or expert adjudication.
 
 | 原件（年代、典藏） / Source | 範圍與定位單元 / Coverage | 底本及公開版本 / Source and release |
 | --- | --- | --- |
@@ -279,6 +279,7 @@ Additional comparative sources (15 distinct series), separate from the historica
 | 《北安普敦總醫院 1812 年度報告（Wellcome EPH++82:4）》<br>State of the General Infirmary at Northampton (1812) | 2 幅／4 印刷面；998 定位單元 | [館方底本](https://wellcomecollection.org/works/tzuxwnrt) · [GitHub v0.2.0](https://github.com/poplolioi11/northampton-general-infirmary-1812-wellcome-transcription/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25130971) · [系列 DOI](https://doi.org/10.5281/zenodo.25130970) |
 | 《北安普敦總醫院 1807 年度報告（Wellcome EPH++82:3）》<br>Report of the State of the General Infirmary at Northampton (1807) | 2 幅／4 印刷面；880 定位單元 | [館方底本](https://wellcomecollection.org/works/z3h2ndxn) · [GitHub v0.2.0](https://github.com/poplolioi11/northampton-general-infirmary-1807-wellcome-transcription/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25134321) · [系列 DOI](https://doi.org/10.5281/zenodo.25134320) |
 | 《今世浪華醫家名鑑 前編（1845，日本國文學研究資料館、大阪公立大學杉本圖書館森文庫）》<br>Konsei Naniwa ika meikan, zenpen; Directory of Osaka Medical Practitioners | 44 幅，41 跨頁／82 個內葉面；287 張實體姓名名卡；364 定位單元 | [館方底本](https://kokusho.nijl.ac.jp/biblio/100047001) · [GitHub v0.2.0](https://github.com/poplolioi11/nijl-100047001-osaka-medical-directory-1845/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25151422) · [系列 DOI](https://doi.org/10.5281/zenodo.25151421) |
+| 《倫敦藥劑師公會會員及法定豁免名錄（1809，Wellcome EPH++4:2）》<br>Catalogue of the Society of Apothecaries, London | 1 幅完整大型刻印名錄；437 定位單元 | [館方底本](https://wellcomecollection.org/works/kx3p9zcn) · [GitHub v0.2.0](https://github.com/poplolioi11/wellcome-kx3p9zcn-london-apothecaries-1809/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25151776) · [系列 DOI](https://doi.org/10.5281/zenodo.25151775) |
 
 同一館藏的不同年份報告是不同歷史報告期，非同書重複版本；修訂則接回各自系列 DOI。原件影像未在這些轉錄包重發。
 
