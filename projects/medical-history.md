@@ -258,9 +258,9 @@ The original 99 series are listed above. This table links each added source to i
 
 ## 其他語言比較醫學史｜Comparative medical history in other languages（2026-12-12–13）
 
-補列 18 件不同館藏底本的日文與歐文醫學史資料。這是上方原有華文文獻範圍之外的分組；包含日本醫學教育及組織史、歐洲醫學職業名錄和慈善醫院報告。原有 99 系列統計依其原範圍保留，不重複計入本組。資料可經 [Zenodo 醫學史社群](https://zenodo.org/communities/late-qing-medical-history/records) 瀏覽。
+補列 19 件不同館藏底本的日文與歐文醫學史資料。這是上方原有華文文獻範圍之外的分組；包含日本醫學教育及組織史、歐洲醫學職業名錄和慈善醫院報告。原有 99 系列統計依其原範圍保留，不重複計入本組。資料可經 [Zenodo 醫學史社群](https://zenodo.org/communities/late-qing-medical-history/records) 瀏覽。
 
-Additional comparative sources (18 distinct series), separate from the historical Chinese-source scope counted above. Diplomatic and reading-order text, JSON and TEI are available in the fixed releases below. Source-linked AI-assisted transcriptions have been independently read and image-adjudicated, but not subjected to full human double collation or expert adjudication.
+Additional comparative sources (19 distinct series), separate from the historical Chinese-source scope counted above. Diplomatic and reading-order text, JSON and TEI are available in the fixed releases below. Source-linked AI-assisted transcriptions have been independently read and image-adjudicated, but not subjected to full human double collation or expert adjudication.
 
 | 原件（年代、典藏） / Source | 範圍與定位單元 / Coverage | 底本及公開版本 / Source and release |
 | --- | --- | --- |
@@ -282,6 +282,7 @@ Additional comparative sources (18 distinct series), separate from the historica
 | 《倫敦藥劑師公會會員及法定豁免名錄（1809，Wellcome EPH++4:2）》<br>Catalogue of the Society of Apothecaries, London | 1 幅完整大型刻印名錄；437 定位單元 | [館方底本](https://wellcomecollection.org/works/kx3p9zcn) · [GitHub v0.2.0](https://github.com/poplolioi11/wellcome-kx3p9zcn-london-apothecaries-1809/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25151776) · [系列 DOI](https://doi.org/10.5281/zenodo.25151775) |
 | 《佛羅倫斯醫師臨床考核核可文憑空白印式（約1800–1810，Wellcome EPH++76:7）》<br>Diploma approbationis in clinica | 1紙正反2幅；真空白受領人欄與原行分詞保留；13 定位單元 | [館方底本](https://wellcomecollection.org/works/pubzwaxh) · [GitHub v0.2.0](https://github.com/poplolioi11/wellcome-pubzwaxh-florence-clinical-diploma/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25151899) · [系列 DOI](https://doi.org/10.5281/zenodo.25151898) |
 | 《英國陸軍醫療部年度宴會入場票（1827，Wellcome EPH/1/1B）》<br>Medical Department of the Army: Annual Dinner Ticket | 1張正反2幅；12位宴席管理人（非全體醫官名錄）；23 定位單元 | [館方底本](https://wellcomecollection.org/works/xg7hcr7q) · [GitHub v0.2.0](https://github.com/poplolioi11/wellcome-xg7hcr7q-army-medical-dinner-1827/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25152083) · [系列 DOI](https://doi.org/10.5281/zenodo.25152082) |
+| 《佛羅倫斯外科執業核可與許可證（1806，Wellcome EPH++76:8）》<br>Patente di abilitazione in chirurgia, e facoltà di esercitarla | 1紙正反2幅；印文、手填、簽署及印記分層；42 定位單元 | [館方底本](https://wellcomecollection.org/works/u8wf72zh) · [GitHub v0.2.0](https://github.com/poplolioi11/wellcome-u8wf72zh-florence-surgery-license/releases/tag/v0.2.0) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.25152356) · [系列 DOI](https://doi.org/10.5281/zenodo.25152355) |
 
 同一館藏的不同年份報告是不同歷史報告期，非同書重複版本；修訂則接回各自系列 DOI。原件影像未在這些轉錄包重發。
 
