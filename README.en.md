@@ -3,23 +3,26 @@
   <img src="assets/field-indigo.jpg" width="100%" alt="Chen-Yu Chu · 曲宸宇">
 </picture>
 
+**ROC Medical One　｜　Rare books · History of medicine · Seal carving · Photography**
+
 **[繁體中文](README.md)**　 [ORCID](https://orcid.org/0009-0003-9738-6914) · [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0003-9738-6914%22) · [Hugging Face](https://huggingface.co/models?author=poplolioi11)
 
-I’m Chen-Yu Chu, a medical student in Taiwan. I work with old medical books, write software, carve seals and take photographs.
+**Selected work**　[Xi yao lue shi](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871) · [FFS Atelier](https://github.com/poplolioi11/ffs-atelier) · [Lean 4 proof](https://github.com/poplolioi11/binary-word-parity-lean)
 
 ## Research and data
 
-- **Digital humanities** · [East Asian medical texts](projects/medical-history.md), hospital reports and charity ledgers.
-- **Historical OCR** · I study errors in vertical text, variant forms and rare characters, and test whether corrections carry over to other books.
-- **Astronomy** · I compare how photometry methods affect transit times estimated from public light curves.
-- **Combinatorics** · [Isomorphisms of binary rewrite graphs](https://doi.org/10.5281/zenodo.23615596) · Paper and proof.
+- **Digital humanities** · [Medical history](projects/medical-history.md) · [Illustrated Analects](https://github.com/poplolioi11/kyoto-rb00009915-lunyu-xiangdang-tujie-1812) · [I Ching line texts](https://github.com/poplolioi11/yigua-wuyingdian-lines) · [Dianshizhai Pictorial](https://github.com/poplolioi11/bsb-dianshizhai-hospital-care-1886)
+- **Historical OCR and collation** · Rare and variant characters, and how well corrections transfer across books. [Fourteen or Forty-Four?](https://datasetcatalog.nlm.nih.gov/dataset?q=0003563146)
+- **Astronomy** · I use public light curves to study transit timing and depth, comparison star selection, photometry methods and eclipsing binaries.
+- **Combinatorics** · [Isomorphisms of binary rewrite graphs](https://doi.org/10.5281/zenodo.23615596) · [Parity imbalance](https://github.com/poplolioi11/binary-word-parity-lean) · [Quadratic and cubic cases](https://github.com/poplolioi11/binary-avoidance-polynomial-parity)
 - **Taiwan open data** · [Public libraries](https://github.com/poplolioi11/tw-public-library-statistics) · [Lending trends](https://poplolioi11.github.io/tw-public-library-statistics/?profile=national-ncl-book-loans-panel&from=2020&to=2024) · [Museum conservation](https://github.com/poplolioi11/tw-public-museum-conservation)
 
 ## Software and design
 
+- **Drawing** · [FFS Atelier](https://github.com/poplolioi11/ffs-atelier) draws formulas, photos and SVGs one stroke at a time.
+- **Web projects** · [Yigua](https://yigua.art/) · [Gosanke Koi](https://poplolioi11.github.io/gosanke-koi/) · [Yunlong](https://github.com/poplolioi11/yunlong) · [Rain Lake](https://github.com/poplolioi11/rain-lake)
 - **Reinforcement learning** · Coursework in [Space Invaders (DQN)](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) and [LunarLander (PPO)](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105).
 - **Merged contributions** · [Choices.js form data](https://github.com/Choices-js/Choices/pull/1459) · [VS Code CSS completions](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X translation](https://github.com/mui/mui-x/pull/24091)
-- **Web projects** · [Yigua](https://yigua.art/), a hexagram guide to the *Book of Changes*, and [Gosanke Koi](https://poplolioi11.github.io/gosanke-koi/), a pond drawn in ASCII.
 
 ---
 
@@ -32,6 +35,10 @@ I’m Chen-Yu Chu, a medical student in Taiwan. I work with old medical books, w
 - [*Si tian kao yan tu*](https://github.com/poplolioi11/ms-chin-c25-sitian-kaoyantu) · Diagrams and text in an astronomical manuscript.
 - [James Legge’s *Yî King*](https://github.com/poplolioi11/yigua-legge-1882) · 450 passages from the 1882 English translation.
 
+Alongside medical texts, I work with hospital reports, charity ledgers, [Korean royal maternity diaries](https://github.com/poplolioi11/aks-k2-3619-v01-royal-maternity-diary), [a directory of Edo physicians](https://github.com/poplolioi11/chiba-300055488-edo-ika-jinmeiroku) and [an account of music lessons in an asylum](https://github.com/poplolioi11/brierre-de-boismont-asylum-music-1860).
+
+Does a passage in *Qi zheng lüe shu* read fourteen or forty-four? The [supplement](https://zenodo.org/records/25193741) records 32 editorial decisions across 31 passages in two copies, including cases where the evidence is too thin to settle a reading. [NLM catalog](https://datasetcatalog.nlm.nih.gov/dataset?q=0003563146)
+
 My AI-assisted transcriptions include shelfmarks, image locations, uncertain readings and revisions. Each release lists its review coverage and reuse terms. Please check unverified passages against the original pages before citing them. Formats include TXT, JSON and TEI XML.
 
 </details>
@@ -39,7 +46,7 @@ My AI-assisted transcriptions include shelfmarks, image locations, uncertain rea
 <details>
 <summary><strong>Datasets and merged changes</strong></summary>
 
-The library data cover branches, holdings and circulation, with CSV, JSONL and SQLite downloads. The museum index records the terms, units and page numbers in each annual report.
+The library data cover branches, holdings and circulation, with [Excel, CSV, Parquet, JSONL and SQLite downloads](https://github.com/poplolioi11/tw-public-library-statistics/releases/tag/v0.13.0). The museum index records the terms, units and page numbers in each annual report.
 
 - **Choices.js** · Fixed a case where a grouped option appeared selected but its value was missing from the submitted form.
 - **VS Code CSS** · Corrected completion snippets for XYZ color spaces.
@@ -74,5 +81,12 @@ Yigua received [Special Kudos from CSS Design Awards](https://www.cssdesignaward
 - **Kaggle** · [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/poplolioi11/intermediate-machine-learning) · [Computer Vision](https://www.kaggle.com/learn/certification/poplolioi11/computer-vision)
 
 [All credentials and issuer links →](assets/certificates/README.md)
+
+</details>
+
+<details>
+<summary><strong>My role</strong></summary>
+
+I choose the questions, sources, methods and tools, shape the design and take part in screening, testing and proofreading. The role of AI varies by project. Each repository describes the work behind the transcriptions, software or proofs and what has been checked.
 
 </details>
