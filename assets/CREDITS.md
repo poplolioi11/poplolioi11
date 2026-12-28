@@ -37,6 +37,6 @@ SOFTWARE.
 
 ## Profile design · 首頁設計
 
-The two original mastheads, `field-indigo.jpg` and `field-vermilion.jpg`, were made with AI assistance. A narrow vertical band divides the name from two softly edged fields of color. The palette draws on Chen-Yu Chu’s photography and painting. The color fields are drawn in code. No photographs, scans of personal work or font files are embedded.
+The two original mastheads, `field-indigo.jpg` and `field-vermilion.jpg`, were made with AI assistance. One vertical line sits near the left edge. Two lines of different widths separate the name from the fields of color on the right. The palette draws on Chen-Yu Chu’s photography and painting. The color fields are drawn in code. No photographs, scans of personal work or font files are embedded.
 
-兩版橫幅以一道窄色帶分隔姓名與右側的色塊。配色取意於曲宸宇的攝影與繪畫，透過程式繪製色層與紋理，製作過程使用 AI 輔助。圖中沒有嵌入私人照片、畫作掃描或字型檔。
+兩版橫幅左緣各留一道細線，姓名與右側色塊之間以一寬一窄兩道線分隔。配色取意於曲宸宇的攝影與繪畫，透過程式繪製色層與紋理，製作過程使用 AI 輔助。圖中沒有嵌入私人照片、畫作掃描或字型檔。

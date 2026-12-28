@@ -5,70 +5,63 @@
 
 **[繁體中文](README.md)**　 [ORCID](https://orcid.org/0009-0003-9738-6914) · [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0003-9738-6914%22) · [Hugging Face](https://huggingface.co/models?author=poplolioi11)
 
-I’m Chen-Yu Chu, a medical student in Taiwan. I transcribe historical medical texts from East Asia and study how machines read old books. I also write software, carve seals and take photographs.
+I’m Chen-Yu Chu, a medical student in Taiwan. I work with old medical books, write software, carve seals and take photographs.
 
-I want readers to be able to trace a character back to the page it came from, or a number back to the source that reported it.
+## Research and data
 
-## Reading old books
+- **Digital humanities** · [East Asian medical texts](projects/medical-history.md), hospital reports and charity ledgers.
+- **Historical OCR** · I study errors in vertical text, variant forms and rare characters, and test whether corrections carry over to other books.
+- **Astronomy** · I compare how photometry methods affect transit times estimated from public light curves.
+- **Combinatorics** · [Isomorphisms of binary rewrite graphs](https://doi.org/10.5281/zenodo.23615596) · Paper and proof.
+- **Taiwan open data** · [Public libraries](https://github.com/poplolioi11/tw-public-library-statistics) · [Lending trends](https://poplolioi11.github.io/tw-public-library-statistics/?profile=national-ncl-book-loans-panel&from=2020&to=2024) · [Museum conservation](https://github.com/poplolioi11/tw-public-museum-conservation)
 
-**How did a Chinese medical book spell “coffee” in 1871?** In my [transcription of *Xi yao lue shi*](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871/blob/a3db20b42a317cb55e42132d7aa31a1bfb892367/book.txt#L8091-L8095), the entry reads 架啡. Is that first character a historical spelling or a transcription error? To tell the difference, we need the original page.
+## Software and design
 
-In my digital humanities work, I link AI-assisted transcriptions to library images and record uncertain readings and corrections. Each release explains which passages have been checked. Drafts can still contain errors.
-
-- [*Irin mōgyū*](https://github.com/poplolioi11/irin-mogyu-kyoto-rb00001220) · Reading marks in a Kyoto University copy show how Japanese readers approached a medical text in Literary Chinese.
-- [*Ippondō iji setsuyaku*](https://github.com/poplolioi11/ippondo-iji-setsuyaku-kyoto-rb00000467) · Compare punctuation and reading marks with their positions on the page.
-- [*Si tian kao yan tu*](https://github.com/poplolioi11/ms-chin-c25-sitian-kaoyantu) · Explore the relationship between diagrams and text in an astronomical manuscript.
-
-[Browse the medical history collections →](projects/medical-history.md)
-
-## Models and observations
-
-**Text recognition** · Where does OCR stumble on vertical text, variant forms and rare characters? I test corrections on material set aside in advance to see whether they carry over to other books.
-
-**Reinforcement learning** · How consistent is a trained agent from one game to the next? My coursework includes [episode scores for Space Invaders](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) and [model weights and evaluations for LunarLander](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105).
-
-<details>
-<summary>See the distribution of scores across 100 Space Invaders episodes</summary>
-
-<a href="https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105"><img src="assets/space-invaders-holdout.png" width="620" alt="Space Invaders DQN scores over 100 held-out episodes, with a mean of 265.6"></a>
-
-I used DQN for Space Invaders and PPO for LunarLander. Both model pages include training settings, weights and evaluation records.
-
-</details>
-
-**Astronomy and mathematics** · I estimate planetary transit times from public light curves and compare photometry methods. I also study [binary substitution graphs](https://doi.org/10.5281/zenodo.23615596).
-
-## Open data and software
-
-[Explore library lending trends](https://poplolioi11.github.io/tw-public-library-statistics/?profile=national-ncl-book-loans-panel&from=2020&to=2024) or download the [Taiwan public library statistics](https://github.com/poplolioi11/tw-public-library-statistics). My [museum conservation index](https://github.com/poplolioi11/tw-public-museum-conservation) preserves each museum’s terms, units and page references so readers can compare annual reports.
-
-**Selected changes merged upstream**
-
-- [Choices.js](https://github.com/Choices-js/Choices/pull/1459) · Fixed a case where an option looked selected but its value was missing from submitted form data.
-- [VS Code CSS](https://github.com/microsoft/vscode-css-languageservice/pull/541) · Corrected completion snippets for XYZ color spaces.
-- [MUI X](https://github.com/mui/mui-x/pull/24091) · Revised Traditional Chinese interface text for Taiwan.
-
-## Type and image
-
-When I carve a seal, I look at the spaces between the characters. On a screen, those gaps help set the pace of reading.
-
-[Yigua](https://yigua.art/) uses hexagrams to guide readers through the *Book of Changes*. It received [Special Kudos from CSS Design Awards](https://www.cssdesignawards.com/sites/yi-gua/50511/). [Gosanke Koi](https://github.com/poplolioi11/gosanke-koi) draws fish, ripples and bubbles with ASCII characters.
-
-<details>
-<summary>View Yigua and Gosanke Koi side by side</summary>
-
-<a href="https://yigua.art/"><img src="assets/yigua.jpg" width="47%" alt="Yigua, a reading interface for the Book of Changes"></a> <a href="https://poplolioi11.github.io/gosanke-koi/"><img src="assets/gosanke-koi.jpg" width="50%" alt="Gosanke Koi, fish and ripples drawn with ASCII characters"></a>
-
-</details>
+- **Reinforcement learning** · Coursework in [Space Invaders (DQN)](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) and [LunarLander (PPO)](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105).
+- **Merged contributions** · [Choices.js form data](https://github.com/Choices-js/Choices/pull/1459) · [VS Code CSS completions](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X translation](https://github.com/mui/mui-x/pull/24091)
+- **Web projects** · [Yigua](https://yigua.art/), a hexagram guide to the *Book of Changes*, and [Gosanke Koi](https://poplolioi11.github.io/gosanke-koi/), a pond drawn in ASCII.
 
 ---
 
 <details>
-<summary><strong>Methods and data formats</strong></summary>
+<summary><strong>Selected texts and transcription notes</strong></summary>
 
-I use shelfmarks and image coordinates to locate text, track uncertain readings and record revisions across releases. I publish readable text alongside JSON and TEI XML, with reuse terms for each version.
+- [*Xi yao lue shi*](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871) · Chinese and English drug names from 1871. See [架啡 and Coffee in the transcription](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871/blob/a3db20b42a317cb55e42132d7aa31a1bfb892367/book.txt#L8091-L8095).
+- [*Irin mōgyū*](https://github.com/poplolioi11/irin-mogyu-kyoto-rb00001220) · Japanese reading marks in Kyoto University’s copy of a medical text in Literary Chinese.
+- [*Ippondō iji setsuyaku*](https://github.com/poplolioi11/ippondo-iji-setsuyaku-kyoto-rb00000467) · Punctuation and reading marks linked to the page images.
+- [*Si tian kao yan tu*](https://github.com/poplolioi11/ms-chin-c25-sitian-kaoyantu) · Diagrams and text in an astronomical manuscript.
+- [James Legge’s *Yî King*](https://github.com/poplolioi11/yigua-legge-1882) · 450 passages from the 1882 English translation.
 
-For model experiments I record the environment, training settings, data splits and metrics. In my reinforcement learning coursework I evaluate on held-out seeds and publish checkpoints and episode logs.
+My AI-assisted transcriptions include shelfmarks, image locations, uncertain readings and revisions. Each release lists its review coverage and reuse terms. Please check unverified passages against the original pages before citing them. Formats include TXT, JSON and TEI XML.
+
+</details>
+
+<details>
+<summary><strong>Datasets and merged changes</strong></summary>
+
+The library data cover branches, holdings and circulation, with CSV, JSONL and SQLite downloads. The museum index records the terms, units and page numbers in each annual report.
+
+- **Choices.js** · Fixed a case where a grouped option appeared selected but its value was missing from the submitted form.
+- **VS Code CSS** · Corrected completion snippets for XYZ color spaces.
+- **MUI X** · Revised Traditional Chinese interface text for Taiwan.
+
+</details>
+
+<details>
+<summary><strong>Reinforcement learning results</strong></summary>
+
+The model pages include training environments, parameters, weights and evaluations on held-out seeds. The chart shows scores for 100 Space Invaders episodes, with a mean of 265.6.
+
+<a href="https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105"><img src="assets/space-invaders-holdout.png" width="620" alt="Space Invaders DQN scores over 100 held-out episodes, with a mean of 265.6"></a>
+
+</details>
+
+<details>
+<summary><strong>Web project previews</strong></summary>
+
+<a href="https://yigua.art/"><img src="assets/yigua.jpg" width="47%" alt="Yigua, a reading interface for the Book of Changes"></a> <a href="https://poplolioi11.github.io/gosanke-koi/"><img src="assets/gosanke-koi.jpg" width="50%" alt="Gosanke Koi, fish and ripples drawn with ASCII characters"></a>
+
+Yigua received [Special Kudos from CSS Design Awards](https://www.cssdesignawards.com/sites/yi-gua/50511/). The [Gosanke Koi source code](https://github.com/poplolioi11/gosanke-koi) covers fish movement, ripples and bubbles.
 
 </details>
 
