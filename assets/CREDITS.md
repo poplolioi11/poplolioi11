@@ -34,3 +34,9 @@ SOFTWARE.
 - `research-focus.png`: typographic graphic for the research profile.｜研究方向的雙語字體圖像。
 - `space-invaders-holdout.png`: course experiment figure derived from the [100 held-out episode records](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105/blob/302d7225cd5a75fcdb562845bc2c6c3ea72d9e88/evaluation-episodes.csv). The bars count episodes by return.｜依固定版本的 100 個保留回合紀錄繪製，長條顯示各回報值的回合數。
 - Certificate images and their issuer links are documented in [the credential index](certificates/README.md).｜證書圖片與發證連結見證書索引。
+
+## Profile design · 首頁設計
+
+The two original mastheads, `field-indigo.jpg` and `field-vermilion.jpg`, were made with AI assistance. A narrow vertical band divides the name from two softly edged fields of color. The palette draws on Chen-Yu Chu’s photography and painting. The color fields are drawn in code. No photographs, scans of personal work or font files are embedded.
+
+兩版橫幅以一道窄色帶分隔姓名與右側的色塊。配色取意於曲宸宇的攝影與繪畫，透過程式繪製色層與紋理，製作過程使用 AI 輔助。圖中沒有嵌入私人照片、畫作掃描或字型檔。
