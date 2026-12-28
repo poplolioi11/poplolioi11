@@ -11,7 +11,7 @@
 
 ## Research and data
 
-- **Digital humanities** · [Medical history](projects/medical-history.md) · [Illustrated Analects](https://github.com/poplolioi11/kyoto-rb00009915-lunyu-xiangdang-tujie-1812) · [I Ching line texts](https://github.com/poplolioi11/yigua-wuyingdian-lines) · [Dianshizhai Pictorial](https://github.com/poplolioi11/bsb-dianshizhai-hospital-care-1886)
+- **Digital humanities** · [Medical history](projects/medical-history.md) · [Illustrated Analects](https://github.com/poplolioi11/kyoto-rb00009915-lunyu-xiangdang-tujie-1812) · [Dianshizhai Pictorial](https://github.com/poplolioi11/bsb-dianshizhai-hospital-care-1886)
 - **Historical OCR and collation** · Rare and variant characters, and how well corrections transfer across books. [Fourteen or Forty-Four?](https://datasetcatalog.nlm.nih.gov/dataset?q=0003563146)
 - **Astronomy** · I use public light curves to study transit timing and depth, comparison star selection, photometry methods and eclipsing binaries.
 - **Combinatorics** · [Isomorphisms of binary rewrite graphs](https://doi.org/10.5281/zenodo.23615596) · [Parity imbalance](https://github.com/poplolioi11/binary-word-parity-lean) · [Quadratic and cubic cases](https://github.com/poplolioi11/binary-avoidance-polynomial-parity)
@@ -20,7 +20,7 @@
 ## Software and design
 
 - **Drawing** · [FFS Atelier](https://github.com/poplolioi11/ffs-atelier) draws formulas, photos and SVGs one stroke at a time.
-- **Web projects** · [Yigua](https://yigua.art/) · [Gosanke Koi](https://poplolioi11.github.io/gosanke-koi/) · [Yunlong](https://github.com/poplolioi11/yunlong) · [Rain Lake](https://github.com/poplolioi11/rain-lake)
+- **Web projects** · [Yigua (website)](https://yigua.art/) · [Gosanke Koi](https://poplolioi11.github.io/gosanke-koi/) · [Yunlong](https://github.com/poplolioi11/yunlong) · [Rain Lake](https://github.com/poplolioi11/rain-lake)
 - **Reinforcement learning** · Coursework in [Space Invaders (DQN)](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) and [LunarLander (PPO)](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105).
 - **Merged contributions** · [Choices.js form data](https://github.com/Choices-js/Choices/pull/1459) · [VS Code CSS completions](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X translation](https://github.com/mui/mui-x/pull/24091)
 

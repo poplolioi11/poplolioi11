@@ -11,7 +11,7 @@
 
 ## 研究與資料
 
-- **數位人文**　[醫學史文獻索引](projects/medical-history.md) · [《論語郷黨圖解》](https://github.com/poplolioi11/kyoto-rb00009915-lunyu-xiangdang-tujie-1812) · [《周易》爻辭](https://github.com/poplolioi11/yigua-wuyingdian-lines) · [《點石齋畫報》](https://github.com/poplolioi11/bsb-dianshizhai-hospital-care-1886)
+- **數位人文**　[醫學史文獻索引](projects/medical-history.md) · [《論語郷黨圖解》](https://github.com/poplolioi11/kyoto-rb00009915-lunyu-xiangdang-tujie-1812) · [《點石齋畫報》](https://github.com/poplolioi11/bsb-dianshizhai-hospital-care-1886)
 - **古籍辨識與校勘**　異體字、罕字與跨書 OCR 校正。[十四，還是四十四？](https://datasetcatalog.nlm.nih.gov/dataset?q=0003563146)
 - **天文**　比較不同測光方法與比較星選法，從公開光變曲線估計凌日時間和深度，也研究食雙星。
 - **組合數學**　[二元替換圖的同構問題](https://doi.org/10.5281/zenodo.23615596) · [二元字串的奇偶失衡](https://github.com/poplolioi11/binary-word-parity-lean) · [二次與三次多項式的奇偶問題](https://github.com/poplolioi11/binary-avoidance-polynomial-parity)
@@ -20,7 +20,7 @@
 ## 程式與設計
 
 - **互動繪圖**　[軌跡工房](https://github.com/poplolioi11/ffs-atelier) · 看公式、照片和 SVG 一筆一筆畫出來。
-- **網頁創作**　[一卦](https://yigua.art/) · [御三家錦鯉](https://poplolioi11.github.io/gosanke-koi/) · [雲龍](https://github.com/poplolioi11/yunlong) · [雨湖](https://github.com/poplolioi11/rain-lake)
+- **網頁創作**　[一卦（網站）](https://yigua.art/) · [御三家錦鯉](https://poplolioi11.github.io/gosanke-koi/) · [雲龍](https://github.com/poplolioi11/yunlong) · [雨湖](https://github.com/poplolioi11/rain-lake)
 - **強化學習**　課程實驗 · [Space Invaders（DQN）](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) · [LunarLander（PPO）](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105)
 - **開源貢獻**　已合併的修正 · [Choices.js 表單](https://github.com/Choices-js/Choices/pull/1459) · [VS Code 色彩補全](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X 繁中翻譯](https://github.com/mui/mui-x/pull/24091)
 
