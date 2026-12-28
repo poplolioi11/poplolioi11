@@ -3,11 +3,11 @@
   <img src="assets/field-indigo.jpg" width="100%" alt="曲宸宇 · Chen-Yu Chu">
 </picture>
 
-**ROC Medical One　｜　古籍・醫學史・篆刻・攝影**
+**ROC Medical One｜古籍・醫學史・篆刻・攝影**
+
+**選作**　[西藥略釋](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871) · [軌跡工房](https://github.com/poplolioi11/ffs-atelier) · [Lean 4 證明](https://github.com/poplolioi11/binary-word-parity-lean)
 
 **[English](README.en.md)**　 [ORCID](https://orcid.org/0009-0003-9738-6914) · [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0003-9738-6914%22) · [Hugging Face](https://huggingface.co/models?author=poplolioi11)
-
-**選作**　[西藥略釋](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871)　·　[軌跡工房](https://github.com/poplolioi11/ffs-atelier)　·　[Lean 4 證明](https://github.com/poplolioi11/binary-word-parity-lean)
 
 ## 研究與資料
 

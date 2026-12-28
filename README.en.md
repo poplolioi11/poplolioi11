@@ -3,11 +3,11 @@
   <img src="assets/field-indigo.jpg" width="100%" alt="Chen-Yu Chu · 曲宸宇">
 </picture>
 
-**ROC Medical One　｜　Rare books · History of medicine · Seal carving · Photography**
-
-**[繁體中文](README.md)**　 [ORCID](https://orcid.org/0009-0003-9738-6914) · [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0003-9738-6914%22) · [Hugging Face](https://huggingface.co/models?author=poplolioi11)
+**ROC Medical One｜Rare books · History of medicine · Seal carving · Photography**
 
 **Selected work**　[Xi yao lue shi](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871) · [FFS Atelier](https://github.com/poplolioi11/ffs-atelier) · [Lean 4 proof](https://github.com/poplolioi11/binary-word-parity-lean)
+
+**[繁體中文](README.md)**　 [ORCID](https://orcid.org/0009-0003-9738-6914) · [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0003-9738-6914%22) · [Hugging Face](https://huggingface.co/models?author=poplolioi11)
 
 ## Research and data
 
