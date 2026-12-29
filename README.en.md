@@ -27,7 +27,7 @@ Find medical texts, classics, astronomical manuscripts and records of care by su
 - **Reinforcement learning** · Coursework in [Space Invaders (DQN)](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) and [LunarLander (PPO)](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105).
 - **Merged contributions** · [Choices.js form data](https://github.com/Choices-js/Choices/pull/1459) · [VS Code CSS completions](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X translation](https://github.com/mui/mui-x/pull/24091)
 
-<a href="https://yigua.art/"><img src="assets/yigua.jpg" width="620" alt="Yigua · Read the Yijing through its hexagrams"></a>
+<a href="https://yigua.art/"><img src="https://raw.githubusercontent.com/poplolioi11/poplolioi11/main/assets/yigua.jpg" width="620" alt="Yigua · Read the Yijing through its hexagrams"></a>
 
 [Yigua · Read the Yijing through its hexagrams →](https://yigua.art/)
 

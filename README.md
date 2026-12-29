@@ -27,7 +27,7 @@
 - **強化學習**　課程實驗 · [Space Invaders（DQN）](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) · [LunarLander（PPO）](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105)
 - **開源貢獻**　已合併的修正 · [Choices.js 表單](https://github.com/Choices-js/Choices/pull/1459) · [VS Code 色彩補全](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X 繁中翻譯](https://github.com/mui/mui-x/pull/24091)
 
-<a href="https://yigua.art/"><img src="assets/yigua.jpg" width="620" alt="《一卦》 · 從卦象讀《周易》"></a>
+<a href="https://yigua.art/"><img src="https://raw.githubusercontent.com/poplolioi11/poplolioi11/main/assets/yigua.jpg" width="620" alt="《一卦》 · 從卦象讀《周易》"></a>
 
 [《一卦》 · 從卦象讀《周易》 →](https://yigua.art/)
 
