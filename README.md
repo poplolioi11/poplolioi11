@@ -9,6 +9,9 @@
 
 **[English](README.en.md)**　 [ORCID](https://orcid.org/0009-0003-9738-6914) · [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0003-9738-6914%22) · [Hugging Face](https://huggingface.co/models?author=poplolioi11)
 
+**[古籍與史料索引 →](projects/historical-sources.md)**  
+醫學史、經典、天文手稿與照護紀錄，依主題找資料。
+
 ## 研究與資料
 
 - **數位人文**　[醫學史文獻索引](projects/medical-history.md) · [《論語郷黨圖解》](https://github.com/poplolioi11/kyoto-rb00009915-lunyu-xiangdang-tujie-1812) · [《點石齋畫報》](https://github.com/poplolioi11/bsb-dianshizhai-hospital-care-1886)
@@ -23,6 +26,10 @@
 - **網頁創作**　[一卦（網站）](https://yigua.art/) · [御三家錦鯉](https://poplolioi11.github.io/gosanke-koi/) · [雲龍](https://github.com/poplolioi11/yunlong) · [雨湖](https://github.com/poplolioi11/rain-lake)
 - **強化學習**　課程實驗 · [Space Invaders（DQN）](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) · [LunarLander（PPO）](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105)
 - **開源貢獻**　已合併的修正 · [Choices.js 表單](https://github.com/Choices-js/Choices/pull/1459) · [VS Code 色彩補全](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X 繁中翻譯](https://github.com/mui/mui-x/pull/24091)
+
+<a href="https://yigua.art/"><img src="assets/yigua.jpg" width="620" alt="《一卦》 · 從卦象讀《周易》"></a>
+
+[《一卦》 · 從卦象讀《周易》 →](https://yigua.art/)
 
 ---
 

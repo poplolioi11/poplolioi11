@@ -9,6 +9,9 @@
 
 **[繁體中文](README.md)**　 [ORCID](https://orcid.org/0009-0003-9738-6914) · [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0003-9738-6914%22) · [Hugging Face](https://huggingface.co/models?author=poplolioi11)
 
+**[Historical texts and sources →](projects/historical-sources.md)**  
+Find medical texts, classics, astronomical manuscripts and records of care by subject.
+
 ## Research and data
 
 - **Digital humanities** · [Medical history](projects/medical-history.md) · [Illustrated Analects](https://github.com/poplolioi11/kyoto-rb00009915-lunyu-xiangdang-tujie-1812) · [Dianshizhai Pictorial](https://github.com/poplolioi11/bsb-dianshizhai-hospital-care-1886)
@@ -23,6 +26,10 @@
 - **Web projects** · [Yigua (website)](https://yigua.art/) · [Gosanke Koi](https://poplolioi11.github.io/gosanke-koi/) · [Yunlong](https://github.com/poplolioi11/yunlong) · [Rain Lake](https://github.com/poplolioi11/rain-lake)
 - **Reinforcement learning** · Coursework in [Space Invaders (DQN)](https://huggingface.co/poplolioi11/deep-rl-unit3-atari-20261105) and [LunarLander (PPO)](https://huggingface.co/poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105).
 - **Merged contributions** · [Choices.js form data](https://github.com/Choices-js/Choices/pull/1459) · [VS Code CSS completions](https://github.com/microsoft/vscode-css-languageservice/pull/541) · [MUI X translation](https://github.com/mui/mui-x/pull/24091)
+
+<a href="https://yigua.art/"><img src="assets/yigua.jpg" width="620" alt="Yigua · Read the Yijing through its hexagrams"></a>
+
+[Yigua · Read the Yijing through its hexagrams →](https://yigua.art/)
 
 ---
 
